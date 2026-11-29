@@ -1,32 +1,50 @@
 # National Health and Nutrition Survey Analysis
 
-A data-analysis project based on a national health and nutrition survey dataset.
+A Python-based data analysis project exploring body measurements and health-related indicators from a national health and nutrition survey dataset.
 
-## Project overview
+## Project Overview
 
-This repository is intended to explore health and nutrition measurements in a structured dataset. The analysis can be used to practise data handling, exploratory analysis, visualisation, and interpretation of results.
+This project focuses on understanding a structured health dataset through data preparation, descriptive statistics, visualisation, and correlation analysis. It provides practical experience working with numerical data and interpreting relationships between body measurements.
 
-## Suggested workflow
+## Analysis Workflow
 
-1. Review the dataset and understand its columns.
-2. Check data types, missing values, and unusual observations.
-3. Calculate relevant descriptive statistics.
-4. Create visualisations to explore distributions and relationships.
-5. Summarise findings with clear, evidence-based interpretations.
+1. Load the dataset and inspect its dimensions, columns, and data types.
+2. Separate and examine relevant participant groups where required.
+3. Calculate descriptive statistics to understand distributions.
+4. Derive additional measurements such as Body Mass Index (BMI).
+5. Standardise numerical features using z-scores.
+6. Visualise distributions and relationships between measurements.
+7. Use Pearson and Spearman correlation to explore associations.
+8. Interpret the results while considering the limitations of individual health indicators.
 
-## Tools and topics
+## Tools & Libraries
 
 - Python
-- NumPy and pandas
-- Matplotlib / data visualisation
-- Exploratory data analysis
+- NumPy
+- pandas
+- Matplotlib
+- Seaborn
+- Jupyter Notebook / Google Colab
 
-## Reproducing the analysis
+## Getting Started
 
-Review the notebooks and files in this repository for the dataset location and execution order. Install the dependencies used by those files before running them.
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Chandeep18/National-Health-and-Nutrition-Survey.git
+   cd National-Health-and-Nutrition-Survey
+   ```
+2. Open the notebook in Jupyter Notebook or Google Colab.
+3. Follow the notebook cells in order and ensure the dataset is available at the path or URL used by the notebook.
 
-> Dataset provenance, exact analysis steps, and key findings should be documented here once verified against the notebook and source data.
+## Key Concepts
+
+Exploratory Data Analysis · Descriptive Statistics · Data Standardisation · BMI · Correlation Analysis · Data Visualisation
+
+## Notes
+
+The notebook is the source of truth for the dataset, calculations, and findings. Interpretations from this project are for educational data-analysis purposes and are not medical advice.
 
 ## Author
 
-[Chandeep18](https://github.com/Chandeep18)
+**Chandeep Rekhapalli**  
+[GitHub Profile](https://github.com/Chandeep18)
